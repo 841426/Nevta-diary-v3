@@ -1,0 +1,6 @@
+{
+  "name": "Nevta Diary",
+  "description": "Digital ledger for recording Bihar wedding and auspicious occasion gifts (Nevta) with voice entry, offline sync, bilingual Hindi/English UI, and PDF/Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
